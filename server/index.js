@@ -6,6 +6,8 @@ const pool = require('./db');
 const requireAuth = require('./middleware/auth');
 require('dotenv').config();
 
+const app = express();
+
 const allowedOrigins = process.env.CLIENT_URL
   ? process.env.CLIENT_URL.split(',').map((url) => url.trim())
   : [];
